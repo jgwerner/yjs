@@ -6,7 +6,7 @@
   "browser": "./y.js",
   "module": "./src/y.js",
   "scripts": {
-    "start": "node --experimental-modules src/Connectors/WebsocketsConnector/server.mjs",
+    "start": "node init && node --experimental-modules src/Connectors/WebsocketsConnector/server.mjs",
     "test": "npm run lint",
     "debug": "concurrently 'rollup -wc rollup.test.js' 'cutest-serve y.test.js -o'",
     "lint": "standard src/**/*.mjs test/**/*.mjs tests-lib/**/*.mjs",
